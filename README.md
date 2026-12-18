@@ -1,22 +1,42 @@
-# Tanmoy Digital Studio
+# Tanmoy Digital Studio — 3D Portfolio
 
-React + TypeScript + Vite, GSAP (ScrollTrigger), Three.js, Lucide. Plain CSS (no Tailwind).
+Single-page portfolio built with React, TypeScript, Vite, React Three Fiber, Three.js and GSAP.
 
 ## Run locally
-    npm install
-    npm run dev          # http://localhost:5173
-    npm run build        # type-check + production build into dist/
-    npm run preview
 
-## Your photo
-Put `tanmoy.png` in the `public/` folder. It is loaded via a relative path, so it works at any GitHub Pages subpath. If missing, a labelled placeholder shows.
+Use Node.js 20 or newer. From this folder run:
 
-## Deploy on GitHub Pages
-1. Push to `main`. 2. Repo Settings > Pages > Source: **GitHub Actions**. The included workflow builds and deploys.
-`base: './'` in vite.config.ts keeps all assets working under `/repo-name/`.
+```bash
+npm install
+npm run typecheck
+npm run build
+npm run dev
+```
 
-## Contact form
-No backend is faked. Without configuration, the form validates then opens the visitor's email app (mailto). For true in-page sending, create a free Formspree form and add its URL as a repo secret `VITE_FORM_ENDPOINT` (or `.env`: `VITE_FORM_ENDPOINT=https://formspree.io/f/xxxx`). It is a public form URL, not a secret key.
+The production website is generated in `dist/`.
 
-## Edit content
-Company info, services, projects, skills: `src/data.ts`. Colours and type: top of `src/styles.css`. Logo: `Logo` in `src/App.tsx` and `public/favicon.svg`. Update the URL in `public/sitemap.xml` after deploying.
+## GitHub Pages deployment
+
+1. Upload the **contents of this folder** to the root of the `tanmoy-digital-studio` GitHub repository (the `.github` folder must also be included).
+2. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
+3. Push the files to the `main` branch, or run the workflow manually from **Actions**.
+4. Wait for both the Build and Deploy jobs to finish successfully.
+
+The workflow uses `npm install` because the supplied project did not contain a `package-lock.json`; this avoids the previous `npm ci` failure. For fully reproducible dependency versions, run `npm install` locally and commit the generated `package-lock.json` before future releases.
+
+## Project content
+
+- `src/data.ts`: studio details, services, project list, technologies and process steps.
+- `src/scene/World.tsx`: Three.js scene, camera travel and 3D model animation.
+- `src/ui/`: intro, navigation and page sections.
+- `src/styles.css`: responsive styling and reduced-motion support.
+- `public/assets/3d/`: optimized GLB models used by the browser.
+- `public/sitemap.xml` and `public/robots.txt`: search engine discovery.
+
+## Blender note
+
+The included `.glb` files are browser-ready 3D models, not editable Blender `.blend` project files. They can be imported into Blender and replaced with new models while preserving the filenames and expected mesh names documented in `src/scene/World.tsx`. A Blender application is required to create or render native `.blend` projects and pre-rendered cinematic video files.
+
+## Performance and accessibility
+
+The scene reduces rendering quality on smaller/low-core devices, disables continuous animation for reduced-motion preferences, and provides a readable fallback if WebGL is unavailable. The site remains a single-page experience.
