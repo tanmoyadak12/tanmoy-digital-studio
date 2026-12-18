@@ -26,10 +26,8 @@ jobs:
         with:
           node-version: 20
 
-      # This project ZIP did not include package-lock.json. npm install is used
-      # so the first GitHub Pages build does not fail at the npm ci step.
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: Check TypeScript
         run: npm run typecheck
