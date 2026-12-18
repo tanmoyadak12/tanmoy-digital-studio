@@ -1,25 +1,22 @@
-export const studio = {
-  name: 'Tanmoy Digital Studio', founder: 'Tanmoy Adak', tagline: 'Creating Beyond Imagination.',
+export const CO = {
+  name: 'Tanmoy Digital Studio', founder: 'Tanmoy Adak', email: 'tanmoyadak112@gmail.com',
+  phone: '+91 6296062310', tel: '+916296062310', wa: 'https://wa.me/916296062310',
+  fb: 'https://www.facebook.com/share/1JU2bmDHfw/',
+  ig: 'https://www.instagram.com/thetanmoyadak?lqvp=Y2thZDEyd3VrcGhw',
   address: 'Kanakpur, Balipur, Hooghly, West Bengal 712401, India',
-  email: 'tanmoyadak112@gmail.com', phone: '+91 6296062310', whatsapp: 'https://wa.me/916296062310',
-  facebook: 'https://www.facebook.com/share/1JU2bmDHfw/',
-  instagram: 'https://www.instagram.com/thetanmoyadak?lqvp=Y2thZDEyd3VrcGhw',
 }
-export const services = [
-  { id: 'android', title: 'Android Application Development', text: 'Native Android apps built with Kotlin and Jetpack Compose, backed by Firebase and Firestore.', points: ['Kotlin and Jetpack Compose', 'Firebase and Firestore backends', 'Management and tracking apps'] },
-  { id: 'software', title: 'Custom Software Development', text: 'Software shaped around how your organisation actually works, from records to reports.', points: ['Requirement-first design', 'Structured data and reports', 'Maintenance and updates'] },
-  { id: 'web', title: 'Website Development', text: 'Fast, responsive websites that are easy for visitors to use and for search engines to read.', points: ['React and TypeScript', 'Responsive on every device', 'SEO-friendly structure'] },
-  { id: 'invites', title: 'Digital Wedding Invitations', text: 'Animated invitation websites for weddings and other events, shared with a single link.', points: ['Animated, shareable pages', 'Bengali and English text', 'Event details and countdowns'] },
-  { id: 'creative', title: 'Creative Digital Experiences', text: 'Interactive, animated and 3D web experiences, like the universe you are travelling through now.', points: ['Three.js and WebGL', 'GSAP animation', 'Interactive storytelling'] },
+export const SERVICES = [
+  { id: 'android', icon: 'Smartphone', t: 'Android App Development', d: 'Native Android apps in Kotlin and Jetpack Compose, with Firebase backends.', more: 'From idea and interface design to a working app: authentication, databases, real-time data and clean Material interfaces.' },
+  { id: 'software', icon: 'Code2', t: 'Custom Software Development', d: 'Software shaped around how your organisation actually works.', more: 'Management systems, dashboards and internal tools, planned with you and built to be maintained.' },
+  { id: 'wedding', icon: 'Heart', t: 'Digital Wedding Invitations', d: 'Animated, shareable invitation websites in your language.', more: 'Story, photos, countdown, venue details and family names, designed for phones and shared as one link.' },
+  { id: 'event', icon: 'CalendarHeart', t: 'Digital Event Invitations', d: 'Invitations for ceremonies, birthdays and community events.', more: 'Rice ceremonies, birthdays, openings and more: a lightweight page that is easy to customise per event.' },
+  { id: 'web', icon: 'Globe', t: 'Website Solutions', d: 'Fast, responsive websites for businesses and individuals.', more: 'Portfolios, business sites and landing pages, built with HTML, CSS, JavaScript and React.' },
 ]
-export const projects = [
-  { name: 'Chetana Charitable Trust', text: 'A Trust Management System for managing members, donations, financial records, programs and reports.', tech: ['Android', 'Kotlin', 'Jetpack Compose', 'Firebase', 'Firestore'], link: '' },
+export const PROJECTS = [
+  { cat: 'Android Applications', t: 'Chetana Charitable Trust', d: 'Trust management system built with Kotlin, Jetpack Compose, Firebase and Firestore.', real: true },
+  { cat: 'Club Digital Platform · Completed', t: 'Kanakpur Tarun Sangha', d: 'Official club website and members directory, presented as a completed digital presence project by Tanmoy Digital Studio. The club’s Android application is also part of this project showcase.', real: true, website: 'https://kanakpurtarunsangha.in/', members: 'https://kanakpurtarunsangha.in/members.html' },
+  { cat: 'Software Development', t: 'Your software project', d: 'Placeholder. Edit src/data.ts to add a real project.', real: false },
+  { cat: 'Digital Invitations', t: 'Your invitation project', d: 'Placeholder. Edit src/data.ts to add a real project.', real: false },
+  { cat: 'Website Projects', t: 'Your website project', d: 'Placeholder. Edit src/data.ts to add a real project.', real: false },
 ]
-export const tech = ['Kotlin', 'Jetpack Compose', 'Android Studio', 'Firebase', 'Firestore', 'React', 'TypeScript', 'Three.js', 'GSAP', 'HTML', 'CSS', 'JavaScript']
-export const process = [
-  { t: 'Idea', d: 'We listen, define the goal and agree on what success looks like.' },
-  { t: 'Design', d: 'Structure, screens and look are planned before any code is written.' },
-  { t: 'Build', d: 'The product is developed in clear steps you can review.' },
-  { t: 'Test', d: 'Everything is checked across devices and real situations.' },
-  { t: 'Launch', d: 'We publish it, hand it over and stay available for support.' },
-]
+export const SKILLS = ['Kotlin', 'Jetpack Compose', 'Firebase / Firestore', 'UI/UX design', 'HTML, CSS, JavaScript', 'React', 'Database management']

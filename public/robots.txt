@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://tanmoyadak12.github.io/tanmoy-digital-studio/sitemap.xml
+Sitemap: ./sitemap.xml
